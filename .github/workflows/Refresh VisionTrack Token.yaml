@@ -2,7 +2,7 @@ name: Refresh VisionTrack Token
 
 on:
   schedule:
-    - cron: "0 */1 * * *"   #cada 1 h
+    - cron: "23 * * * *"   # cada 1 h, minuto 23 (evita la congestión del minuto 0)
   workflow_dispatch:
 
 concurrency:
